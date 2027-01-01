@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/docker/go-units v0.5.0
 	github.com/go-playground/validator/v10 v10.30.5
 	github.com/hedhyw/bubbles v0.0.5
